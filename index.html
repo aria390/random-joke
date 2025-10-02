@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>random-joke</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="h-screen bg-[#f4f4f4]">
+    <main class="h-full">
+      <section class="h-full flex flex-col justify-center items-center">
+        <div
+          class="text-center p-[20px] rounded-[8px] bg-[#fff] flex flex-col justify-center items-center py-[25px]"
+        >
+          <span class="text-[32px] font-[700]">Random Joke Generator</span>
+          <div
+            
+            class="border-1 border-[#ddd] p-[20px] py-[30px] rounded-[4px] my-[20px] mx-0 w-full"
+          >
+            <p id="jokeText" class="text-[18px] font-[500] w-full">
+              Press the button for a joke!
+            </p>
+          </div>
+          <button
+            id="jokeBtn"
+            class="bg-[#4caf50] text-white py-[10px] px-[20px] cursor-pointer rounded-[4px] text-[16px] font-[500] hover:bg-green-700"
+          >
+            Get Joke
+          </button>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
